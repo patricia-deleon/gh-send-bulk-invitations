@@ -1,6 +1,6 @@
 # Script de Automatización para Invitaciones a Organizaciones de GitHub
 
-Este script de Bash te permite invitar a múltiples usuarios a una organización de GitHub de forma masiva, usando la GitHub CLI y la API de GitHub. Es ideal para agilizar la adición de miembros a equipos o proyectos.
+Este script de Bash te permite invitar a múltiples usuarios a una organización de GitHub de forma masiva, usando la GitHub CLI y la API de GitHub. 
 
 ## Requisitos
 
